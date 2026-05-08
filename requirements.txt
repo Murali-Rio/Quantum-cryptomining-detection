@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+joblib
+matplotlib
+shap
+fpdf2
+qiskit
+qiskit-aer
+qiskit-machine-learning
+requests
+websocket-client
+pygame
